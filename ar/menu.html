@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-root="../">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>القائمة | فرن نايا</title>
+    <meta name="description" content="مناقيش ومعجّنات وحلويات ومشروبات من فرن نايا في البترون، بالدولار والليرة اللبنانية.">
+    <meta property="og:title" content="القائمة | فرن نايا">
+    <meta property="og:description" content="مناقيش ومعجّنات وحلويات ومشروبات من فرن نايا في البترون، بالدولار والليرة اللبنانية.">
+    <link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">انتقل إلى المحتوى</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="../images/icon.svg" alt="" width="38" height="38">فرن نايا</a>
+      <nav class="site-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="menu.html" aria-current="page">القائمة</a>
+        <a href="contact.html">اتصل بنا</a>
+      </nav>
+      <a class="lang" href="../menu.html" lang="en" hreflang="en">English</a>
+    </header>
+
+    <main id="main">
+      <section class="page-head band">
+        <h1>القائمة</h1>
+        <p>أضف ما تحب ثم أرسل الطلب عبر واتساب. الدفع بالدولار أو بالليرة عند الاستلام.</p>
+      </section>
+
+      <div class="menu-layout band">
+        <section aria-label="القائمة">
+          <div class="tools">
+            <div class="filters" id="filters" role="group" aria-label="الأقسام"></div>
+            <div class="search"><input id="search" type="search" placeholder="ابحث في القائمة" aria-label="ابحث في القائمة" autocomplete="off"></div>
+          </div>
+          <noscript><p>فعّل جافاسكربت لعرض القائمة وإرسال الطلب.</p></noscript>
+          <ul class="items" id="items"></ul>
+          <p class="empty" id="no-results" role="status" hidden>لا توجد نتائج. جرّب كلمة أخرى.</p>
+        </section>
+
+        <aside class="order" id="order" aria-labelledby="order-title">
+          <h2 id="order-title">طلبك</h2>
+          <p id="order-empty">طلبك فارغ. أضف شيئاً من القائمة.</p>
+          <ul id="order-list"></ul>
+          <div id="order-summary" hidden>
+            <p class="total"><span>المجموع</span><span><bdi id="total"></bdi><small id="total-lbp"></small></span></p>
+            <p><a class="button" id="send" href="#" target="_blank" rel="noopener">أرسل عبر واتساب</a></p>
+          </div>
+        </aside>
+        <a class="order-bar" id="order-bar" href="#order" hidden></a>
+        <p class="skip" id="announce" aria-live="polite"></p>
+      </div>
+    </main>
+
+    <footer class="site-footer band">
+      <p>فرن نايا، السوق القديم، البترون، لبنان</p>
+      <p>مشروع تجريبي. الفرن والأسعار ورقم الهاتف من نسج الخيال.</p>
+    </footer>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/menu-data.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/menu.js"></script>
+  </body>
+</html>

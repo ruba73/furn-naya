@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | Furn Naya</title>
+    <meta name="description" content="Address, opening hours and contact form for Furn Naya bakery in Batroun.">
+    <meta property="og:title" content="Contact | Furn Naya">
+    <meta property="og:description" content="Address, opening hours and contact form for Furn Naya bakery in Batroun.">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="images/icon.svg" alt="" width="38" height="38">Furn Naya</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </nav>
+      <a class="lang" href="ar/contact.html" lang="ar" hreflang="ar">العربية</a>
+    </header>
+
+    <main id="main">
+      <section class="page-head band">
+        <h1>Contact us</h1>
+        <p>Ask about a large order, an event or anything else.</p>
+      </section>
+
+      <div class="contact band">
+        <form id="contact-form" novalidate>
+          <div>
+            <label for="name">Your name</label>
+            <input id="name" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <p class="error" id="name-error"></p>
+          </div>
+          <div>
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel" aria-describedby="phone-error" required>
+            <p class="error" id="phone-error"></p>
+          </div>
+          <div>
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <p class="note">WhatsApp opens with your message written. Nothing is sent until you press send.</p>
+          <div><button class="button" type="submit">Continue on WhatsApp</button></div>
+          <p id="sent" role="status" hidden>Your message is ready in WhatsApp. Press send there to finish. <a id="sent-link" href="#" target="_blank" rel="noopener">Open WhatsApp again</a></p>
+        </form>
+
+        <div class="details">
+          <div>
+            <h2>Address</h2>
+            <p>Old Souk, Batroun, Lebanon</p>
+            <a class="button ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Batroun+Old+Souk+Lebanon">Get directions</a>
+          </div>
+          <div>
+            <h2>Opening hours</h2>
+            <p class="status" id="status">Open every morning</p>
+            <dl class="hours">
+            <div><dt>Monday to Saturday</dt><dd><bdi>06:00 – 15:00</bdi></dd></div>
+            <div><dt>Sunday</dt><dd><bdi>07:00 – 14:00</bdi></dd></div>
+          </dl>
+          </div>
+          <div>
+            <h2>Phone</h2>
+            <p><bdi dir="ltr">+961 00 000 000</bdi></p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer band">
+      <p>Furn Naya, Old Souk, Batroun, Lebanon</p>
+      <p>A portfolio project. The bakery, prices and phone number are invented.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/contact.js"></script>
+  </body>
+</html>

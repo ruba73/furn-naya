@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-root="">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Menu | Furn Naya</title>
+    <meta name="description" content="Manakish, pastries, sweets and drinks at Furn Naya in Batroun, with prices in US dollars and Lebanese pounds.">
+    <meta property="og:title" content="Menu | Furn Naya">
+    <meta property="og:description" content="Manakish, pastries, sweets and drinks at Furn Naya in Batroun, with prices in US dollars and Lebanese pounds.">
+    <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="images/icon.svg" alt="" width="38" height="38">Furn Naya</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="menu.html" aria-current="page">Menu</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="lang" href="ar/menu.html" lang="ar" hreflang="ar">العربية</a>
+    </header>
+
+    <main id="main">
+      <section class="page-head band">
+        <h1>Menu</h1>
+        <p>Add what you like, then send the order on WhatsApp. Pay in dollars or pounds when you collect it.</p>
+      </section>
+
+      <div class="menu-layout band">
+        <section aria-label="Menu">
+          <div class="tools">
+            <div class="filters" id="filters" role="group" aria-label="Categories"></div>
+            <div class="search"><input id="search" type="search" placeholder="Search the menu" aria-label="Search the menu" autocomplete="off"></div>
+          </div>
+          <noscript><p>Turn on JavaScript to see the menu and place an order.</p></noscript>
+          <ul class="items" id="items"></ul>
+          <p class="empty" id="no-results" role="status" hidden>Nothing matches your search. Try another word.</p>
+        </section>
+
+        <aside class="order" id="order" aria-labelledby="order-title">
+          <h2 id="order-title">Your order</h2>
+          <p id="order-empty">Your order is empty. Add something from the menu.</p>
+          <ul id="order-list"></ul>
+          <div id="order-summary" hidden>
+            <p class="total"><span>Total</span><span><bdi id="total"></bdi><small id="total-lbp"></small></span></p>
+            <p><a class="button" id="send" href="#" target="_blank" rel="noopener">Send on WhatsApp</a></p>
+          </div>
+        </aside>
+        <a class="order-bar" id="order-bar" href="#order" hidden></a>
+        <p class="skip" id="announce" aria-live="polite"></p>
+      </div>
+    </main>
+
+    <footer class="site-footer band">
+      <p>Furn Naya, Old Souk, Batroun, Lebanon</p>
+      <p>A portfolio project. The bakery, prices and phone number are invented.</p>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/menu-data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/menu.js"></script>
+  </body>
+</html>

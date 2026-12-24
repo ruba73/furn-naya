@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-root="../">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>اتصل بنا | فرن نايا</title>
+    <meta name="description" content="العنوان وأوقات العمل ونموذج التواصل مع فرن نايا في البترون.">
+    <meta property="og:title" content="اتصل بنا | فرن نايا">
+    <meta property="og:description" content="العنوان وأوقات العمل ونموذج التواصل مع فرن نايا في البترون.">
+    <link rel="icon" href="../images/icon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="../css/style.css">
+  </head>
+  <body>
+    <a class="skip" href="#main">انتقل إلى المحتوى</a>
+    <header class="site-header">
+      <a class="brand" href="index.html"><img src="../images/icon.svg" alt="" width="38" height="38">فرن نايا</a>
+      <nav class="site-nav" aria-label="القائمة الرئيسية">
+        <a href="index.html">الرئيسية</a>
+        <a href="menu.html">القائمة</a>
+        <a href="contact.html" aria-current="page">اتصل بنا</a>
+      </nav>
+      <a class="lang" href="../contact.html" lang="en" hreflang="en">English</a>
+    </header>
+
+    <main id="main">
+      <section class="page-head band">
+        <h1>اتصل بنا</h1>
+        <p>اسألنا عن الطلبات الكبيرة أو المناسبات أو أي أمر آخر.</p>
+      </section>
+
+      <div class="contact band">
+        <form id="contact-form" novalidate>
+          <div>
+            <label for="name">الاسم</label>
+            <input id="name" name="name" autocomplete="name" aria-describedby="name-error" required>
+            <p class="error" id="name-error"></p>
+          </div>
+          <div>
+            <label for="phone">رقم الهاتف</label>
+            <input id="phone" name="phone" type="tel" dir="ltr" autocomplete="tel" aria-describedby="phone-error" required>
+            <p class="error" id="phone-error"></p>
+          </div>
+          <div>
+            <label for="message">الرسالة</label>
+            <textarea id="message" name="message" rows="5" aria-describedby="message-error" required></textarea>
+            <p class="error" id="message-error"></p>
+          </div>
+          <p class="note">يفتح واتساب ورسالتك مكتوبة. لا يُرسَل شيء قبل أن تضغط إرسال.</p>
+          <div><button class="button" type="submit">تابع عبر واتساب</button></div>
+          <p id="sent" role="status" hidden>رسالتك جاهزة في واتساب. اضغط إرسال هناك لإتمامها. <a id="sent-link" href="#" target="_blank" rel="noopener">افتح واتساب مجدداً</a></p>
+        </form>
+
+        <div class="details">
+          <div>
+            <h2>العنوان</h2>
+            <p>السوق القديم، البترون، لبنان</p>
+            <a class="button ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Batroun+Old+Souk+Lebanon">الاتجاهات على الخريطة</a>
+          </div>
+          <div>
+            <h2>أوقات العمل</h2>
+            <p class="status" id="status">نفتح كل صباح</p>
+            <dl class="hours">
+            <div><dt>من الاثنين إلى السبت</dt><dd><bdi>06:00 – 15:00</bdi></dd></div>
+            <div><dt>الأحد</dt><dd><bdi>07:00 – 14:00</bdi></dd></div>
+          </dl>
+          </div>
+          <div>
+            <h2>الهاتف</h2>
+            <p><bdi dir="ltr">+961 00 000 000</bdi></p>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer class="site-footer band">
+      <p>فرن نايا، السوق القديم، البترون، لبنان</p>
+      <p>مشروع تجريبي. الفرن والأسعار ورقم الهاتف من نسج الخيال.</p>
+    </footer>
+
+    <script src="../js/config.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/contact.js"></script>
+  </body>
+</html>
