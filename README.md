@@ -28,8 +28,13 @@ Download the files and open `index.html` in a browser.
 | `js/main.js` | Code shared by every page |
 | `js/menu.js` | Menu filter, search and order |
 | `js/contact.js` | Contact form checks |
+
+
 #images 
 <img width="1916" height="870" alt="image" src="https://github.com/user-attachments/assets/462ee966-4f9d-428c-8e7a-87604a30f287" />
+<img width="1917" height="867" alt="image" src="https://github.com/user-attachments/assets/631f4302-f7cb-47bf-8e77-2cc056d8fcb9" />
+<img width="1917" height="870" alt="image" src="https://github.com/user-attachments/assets/8e69a0e7-52be-44bd-90dd-24887fa00f03" />
+
 
 
 ## Known limits
